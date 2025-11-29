@@ -68,7 +68,7 @@ font-size: 25px;
 .pbtm{
     overflow-y: scroll;
     flex-wrap: wrap;
-    gap: 10px;
+    gap: 6px;
     display: flex;
     padding: 20px;
     width: 100%;
@@ -137,11 +137,22 @@ font-size: 25px;
 @media (max-width:600px) {
     .box{
     height: 25px;
-     width: 40px;
-font-size: 20px;
+     width: 30px;
+font-size: 15px;
+color: black;
 }
 .element h2{
-    font-size: 20px;
+    font-size: 16px;
     
+}
+.result{
+    width: 250px;
+    height: 40px;
+    font-size: 20px;
+}
+.over{
+    width: 250px;
+    height: 40px;
+    font-size: 20px;
 }
 }
